@@ -1,5 +1,3 @@
-# Inverted Index
-
 ## Inverted Index Construction
 
 <div style="text-align: justify">

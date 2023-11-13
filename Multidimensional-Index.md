@@ -1,5 +1,3 @@
-# Multidimensional Index
-
 ## Introduction
 
 <div style="text-align: justify">
