@@ -14,12 +14,30 @@ An effective way to mitigate this problem is to use dimensionality reduction tec
 
 ## KNN Search
 
-<div style="text-align: justify">
-    emajofnaewiufnearuipcbneau9p
-</div>
+
+El algoritmo de K-NN calcula los `k` objetos más cercanos a un `target`. Esto se consigue de la siguiente forma:
+
+1- Calculamos la distancia entre el `target` y todos los puntos de la colección.
+
+2- Ordenamos en base a la distancia todos los puntos en orden no decreciente.
+
+3- Recuperamos los `k` primeros objetos.
+
+Con este primer algoritmo, conseguimos una complejidad de `O(n*d + n*logn + k)` donde `n` es el número de objetos de la colección, `d` es el costo del calculo de la distancia y `k` es número de vecinos más cercanos.
+
+Luego, para este proyecto aplicamos una mejorara a este algoritmo de la siguiente forma:
+
+1. Creamos un max-heap de tamaño `k` que compare los objetos en base a la distancia.
+
+2. Para cada objeto en la colección.
+    
+    2.1 Calculamos la distancia entre el `target` y el objeto
+
+    2.2 Si nuestro el tamaño del `heap` es menor a k, insertar el objeto al heap. Caso contrario, insertar solo si el la distancia del `top` del `heap` es mayor a la del objeto a insertar.
+
+3. Retornar los `k` elementos del `heap`.
+
+Con este segundo algoritmo conseguimos una complejidad de `O(n*(d+logk) + k*logk)`
 
 ## Range Search
 
-<div style="text-align: justify">
-
-</div>
