@@ -28,6 +28,7 @@ The blocks are then merged by using a divide and conquer approach similar to Mer
 
 <div style="text-align: justify">
 In the merging step, two blocks from each partition are loaded into memory and pushed to a priority queue. The priority queue is sorted by the term's alphabetical order. The terms and the loaded to an output block until it reaches the maximum block size and gets written to disk. In case one block has written all its terms, another block from the emptied block partition is loaded into memory. The process is repeated until all blocks from each partition are merged.
+
 </div>
 
 ## Secondary Memory Management
@@ -54,8 +55,13 @@ index/
 ## Query Execution and Optimization
 
 <div style="text-align: justify">
-The query is processed in three steps: tokenization, retrieval and ranking. Each term from the query is tokenized and binary searched in the index. The score for the retrieved documents is calculated using the cosine similarity with the already normalized tf-idf weights. The documents are then ranked by their score and the top k documents are returned. The norm of the query is not calculated since it is constant and does not affect the ranking.
+The query is processed in three steps: tokenization, retrieval and ranking. Each term from the query is tokenized and binary searched in the index. The score for the retrieved documents is calculated using the cosine similarity with the already normalized tf-idf weights. The norm of the query is not calculated since it is constant and does not affect the ranking. The id mapping is processed using a positions file to retrieve the raw in the original csv. Finally, the documents are then ranked by their score and the top k documents are returned. 
 </div>
+In ranking sort, this is the compare. If
+
+```math
+\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+```
 
 ## PostgreSQL Inverted Index Implementation
 
