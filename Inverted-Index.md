@@ -60,7 +60,11 @@ The query is processed in three steps: tokenization, retrieval and ranking. Each
 In ranking sort, this is the compare. If
 
 ```math
-\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+\frac{\vec{Doc1}.\vec{query}}{|\vec{Doc1}|*|\vec{query}|} \ge \frac{\vec{Doc2}.\vec{query}}{|\vec{Doc2}|*|\vec{query}|}
+```
+Then
+```math
+\frac{\vec{Doc1}.\vec{query}}{|\vec{Doc1}|} \ge \frac{\vec{Doc2}.\vec{query}}{|\vec{Doc2}|}
 ```
 
 ## PostgreSQL Inverted Index Implementation
