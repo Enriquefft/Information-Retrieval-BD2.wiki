@@ -5,7 +5,7 @@ The Inverted Index is a database index that maps document's terms to a list of d
 </div>
 
 <div style="background-color: white; display: inline-block; padding: 10px;">
-    <img src="https://nlp.stanford.edu/IR-book/html/htmledition/img194.png" alt="spimi-index" style="background-color: white;">
+    <img src="https://slideplayer.com/slide/7351989/24/images/4/Merging+of+blocks+is+analogous+to+BSBI..jpg" width="400px" height="300px" style="display: inline-block;"/>
 </div>
 
 <div style="text-align: justify">
@@ -98,13 +98,13 @@ The query is tokenized and the documents are retrieved using the GIN index. The 
 ## Inverted Index Retrieval Performance Evaluation
 
 
-| Number of documents | Inverted Index\*                | PostgreSQL Index |
-| ------------------- | ----------------------------- | ---------------- |
-| 1000                |                               |                  |
-| 2000                |                               |                  |
-| 4000                |                               |                  |
-| 8000                |                               |                  |
-| 16000               |                               |                  |
+| Number of documents | Inverted Index\*                | PostgreSQL Index       |
+| ------------------- | ----------------------------- | ----------------         |
+| 1000                |       4.736 ms                         |       0.040 ms           |
+| 2000                |       12.377 ms                        |       0.042 ms           |
+| 4000                |       9.271 ms                         |       0.047 ms           |
+| 8000                |       11.466 ms                        |       0.049 ms           |
+| 16000               |       12.175 ms                        |       0.062 ms           |
 
 \* Self implementation of Inverted Index
 
