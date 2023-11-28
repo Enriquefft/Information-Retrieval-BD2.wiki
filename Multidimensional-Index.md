@@ -50,3 +50,21 @@ El algoritmo de `Range Search` calcula los objetos dentro de un radio `r` hacia 
 3. Retornar el `array` de objetos.
 
 Con este algoritmo conseguimos una complejidad de `O(n*d)`. Si se desea ordenar el resultado, la complejidad sería `O(n*d + k*logk)`.
+
+## GiST
+
+## Description
+
+<div style="text-align: justify">
+GiST, acronym for Generalized Search Tree, is a PostgreSQL Index that acts as a template for building indexing methods. The GiST index supports R-Tree indexing by storing data of multiple dimensions up to a 100 of these.
+</div>
+
+## Faiss
+
+| N nearest neighbor |                 |        |
+| ------------------- | ----------------------------- | ----------------         |
+| 1000                |        ms                         |        ms           |
+| 2000                |        ms                        |        ms           |
+| 4000                |        ms                         |        ms           |
+| 8000                |        ms                        |        ms           |
+| 16000               |        ms                        |        ms           |
