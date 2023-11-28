@@ -25,19 +25,7 @@ Bellow we can see how diferent songs spectrums behave.
 
 There are several categories of features that can be extracted from music, each with different techniques for extraction. Some of the categories include:
 
-1. **Pitch Features**: These features capture the melody or harmony of the music. Techniques for extraction include Mel Frequency Cepstral Coefficients (MFCC) and Chroma Features.
-
-2. **Spectral Features**: These features capture the spectrum of the music, which includes the distribution of frequencies in the music. Techniques for extraction include Spectral Contrast and Spectral Centroid.
-
-3. **Rhythm Features**: These features capture the rhythm or beat of the music. Techniques for extraction include Zero Crossing Rate and Onset Strength.
-
-4. **Harmonic Features**: These features capture the harmonic structure of the music. Techniques for extraction include Harmonic Spectrum and Tonal Centroid.
-
-## MFCC and Chroma Features
-
-MFCCs are a type of spectral feature that capture the spectral envelope of the music. They are widely used in speech and music processing due to their ability to capture the shape of the spectrum over time. The MFCCs are calculated by taking the Discrete Cosine Transform (DCT) of the power spectrum of the music, and then taking the logarithm of the result. This results in a set of coefficients that capture the shape of the spectrum over time.
-
-Chroma Features, on the other hand, are a type of pitch feature that capture the distribution of pitches in the music. They are calculated by projecting the power spectrum of the music onto a set of 12 bins that represent the 12 semitones of the chromatic scale. This results in a set of coefficients that capture the distribution of pitches in the music over time.
+1. **[chroma cens](https://librosa.org/doc/main/generated/librosa.feature.chroma_cens.html#librosa.feature.chroma_cens) & [tempogram](https://librosa.org/doc/main/generated/librosa.feature.tempogram.html#librosa.feature.tempogram)**: The chroma cens is a representation of the 
 
 ## Choices of Features
 
